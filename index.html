@@ -1,203 +1,117 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>韓life（香春町）</title>
-
-<style>
-body{
-    margin:0;
-    font-family:Arial, sans-serif;
-    background:#f4f4f4;
-}
-
-header{
-    background:#c62828;
-    color:white;
-    text-align:center;
-    padding:30px;
-}
-
-nav{
-    background:#8e0000;
-    text-align:center;
-    padding:15px;
-}
-
-nav a{
-    color:white;
-    text-decoration:none;
-    margin:20px;
-    font-size:18px;
-}
-
-section{
-    width:80%;
-    margin:auto;
-    margin-top:30px;
-    background:white;
-    padding:25px;
-    border-radius:10px;
-    box-shadow:0px 0px 10px gray;
-}
-
-img{
-    width:100%;
-    border-radius:10px;
-}
-
-table{
-    width:100%;
-    border-collapse:collapse;
-}
-
-table,th,td{
-    border:1px solid gray;
-}
-
-th{
-    background:#c62828;
-    color:white;
-}
-
-th,td{
-    padding:12px;
-    text-align:center;
-}
-
-footer{
-    background:#333;
-    color:white;
-    text-align:center;
-    padding:20px;
-    margin-top:40px;
-}
-</style>
-
-</head>
-
-<body>
-
-<header>
-
-<h1>韓life（韓ライフ）</h1>
-
-<p>福岡県田川郡香春町にある人気韓国料理店</p>
-
-</header>
-
-<nav>
-
-<a href="#about">お店について</a>
-<a href="#menu">人気メニュー</a>
-<a href="#access">アクセス</a>
-
-</nav>
-
-<section id="about">
-
-<h2>お店について</h2>
-
-<img src="kanlife.jpg" alt="韓life">
-
-<p>
-
-韓lifeは福岡県田川郡香春町にある韓国料理店です。
-
-韓国出身の店主が作る本格的な韓国料理を楽しめます。
-
-サムギョプサルやビビンバ、チヂミなどが人気で、
-
-地元の方からも高い評価を受けています。
-
-</p>
-
-</section>
-
-<section id="menu">
-
-<h2>人気メニュー</h2>
-
-<table>
-
-<tr>
-
-<th>料理</th>
-
-<th>特徴</th>
-
-</tr>
-
-<tr>
-
-<td>サムギョプサル</td>
-
-<td>厚切り豚肉を野菜で包んで食べる人気メニュー</td>
-
-</tr>
-
-<tr>
-
-<td>石焼ビビンバ</td>
-
-<td>熱々の石鍋で楽しめる定番料理</td>
-
-</tr>
-
-<tr>
-
-<td>チヂミ</td>
-
-<td>外はカリカリ、中はもちもち</td>
-
-</tr>
-
-<tr>
-
-<td>キムチ</td>
-
-<td>本場韓国の味</td>
-
-</tr>
-
-</table>
-
-</section>
-
-<section id="access">
-
-<h2>店舗情報</h2>
-
-<ul>
-
-<li>住所：福岡県田川郡香春町高野76-1</li>
-
-<li>ジャンル：韓国料理</li>
-
-<li>駐車場：あり</li>
-
-<li>営業時間：昼・夜営業</li>
-
-</ul>
-
-<br>
-
-<a href="https://maps.google.com" target="_blank">
-
-Googleマップを見る
-
-</a>
-
-</section>
-
-<footer>
-
-<p>2026 韓life紹介ホームページ</p>
-
-</footer>
-
-</body>
-
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>架空の送金メッセージ | HTML学習デモ</title>
+
+    <style>
+      :root {
+        font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+          "Yu Gothic", sans-serif;
+        background: #f4f5f7;
+        color: #202124;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+      }
+
+      .card {
+        width: min(100%, 440px);
+        background: white;
+        border-radius: 20px;
+        padding: 32px 28px 28px;
+        box-shadow: 0 12px 30px rgba(25, 35, 50, 0.12);
+        text-align: center;
+      }
+
+      .demo-label {
+        display: inline-block;
+        margin: 0 0 22px;
+        padding: 7px 12px;
+        border: 1px solid #b86b00;
+        border-radius: 999px;
+        background: #fff7e8;
+        color: #7a4700;
+        font-weight: 700;
+        font-size: 0.85rem;
+      }
+
+      .icon {
+        width: 62px;
+        height: 62px;
+        margin: 0 auto 18px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        background: #e8f6ee;
+        color: #08783f;
+        font-size: 2rem;
+        font-weight: 800;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 1.35rem;
+      }
+
+      .amount {
+        margin: 16px 0 7px;
+        color: #08783f;
+        font-size: 2.8rem;
+        font-weight: 800;
+      }
+
+      .message {
+        margin: 0;
+        line-height: 1.7;
+      }
+
+      .notice {
+        margin: 26px 0 0;
+        padding: 14px;
+        border-radius: 10px;
+        background: #f0f2f5;
+        color: #4b5563;
+        font-size: 0.86rem;
+        line-height: 1.65;
+        text-align: left;
+      }
+
+      .code {
+        margin-top: 18px;
+        color: #6b7280;
+        font-size: 0.78rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="card">
+      <p class="demo-label">※paypay表示に時間がかかる場合時間をおいてお待ちください</p>
+
+      <div class="icon">✓</div>
+
+      <h1>きぐれねこからの送金メッセージ</h1>
+      <p class="amount">¥50,000</p>
+      <p class="message">あなたに送金しました</p>
+
+      <p class="notice">
+        このページは5分以内に開かないと正常に受け取れない場合があります。
+        受け取る際は期限内にお願いします。
+        不具合の場合株式会社paypayにお電話ください。
+      </p>
+
+      <p class="code">KABUSIKI·PAYPAY KAISYA</p>
+    </main>
+  </body>
 </html>
