@@ -1,117 +1,109 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>PayPay送金|株式会社PayPay</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ゲームメンバー募集</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #12151c;
+      color: #e2e8f0;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #1e2430;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    }
+    h1 {
+      color: #38bdf8;
+      font-size: 1.5rem;
+      border-bottom: 2px solid #38bdf8;
+      padding-bottom: 10px;
+    }
+    .info-box {
+      background-color: #283040;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+    }
+    .info-box p { margin: 8px 0; }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 6px;
+      border: 1px solid #475569;
+      background-color: #0f172a;
+      color: #fff;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 20px;
+      background-color: #38bdf8;
+      color: #0f172a;
+      font-weight: bold;
+      font-size: 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover { background-color: #7dd3fc; }
+  </style>
+</head>
+<body>
 
-    <style>
-      :root {
-        font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
-          "Yu Gothic", sans-serif;
-        background: #f4f5f7;
-        color: #202124;
-      }
+<div class="container">
+  <h1>🎮 一緒に遊ぶメンバー募集中！</h1>
 
-      * {
-        box-sizing: border-box;
-      }
+  <!-- 募集内容エリア（ここを自由に書き換えてください） -->
+  <div class="info-box">
+    <p><strong>対象ゲーム：</strong> Apex / Valorant / モンハン など</p>
+    <p><strong>募集人数：</strong> あと2名</p>
+    <p><strong>活動時間：</strong> 平日 21:00〜24:00 / 休日</p>
+    <p><strong>ボイスチャット：</strong> Discord（聞き専もOK）</p>
+    <p><strong>プレイスタイル：</strong> 楽しくワイワイ！初心者歓迎です。</p>
+  </div>
 
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        padding: 24px;
-      }
+  <!-- 応募フォーム（送信すると自分に通知が来ます） -->
+  <h2>参加応募フォーム</h2>
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <!-- ▼ここに取得したアクセスキーを貼り付ける -->
+    <input type="hidden" name="access_key" value="あなたのアクセスキー">
 
-      .card {
-        width: min(100%, 440px);
-        background: white;
-        border-radius: 20px;
-        padding: 32px 28px 28px;
-        box-shadow: 0 12px 30px rgba(25, 35, 50, 0.12);
-        text-align: center;
-      }
+    <label>ニックネーム</label>
+    <input type="text" name="name" placeholder="例：たろう" required>
 
-      .demo-label {
-        display: inline-block;
-        margin: 0 0 22px;
-        padding: 7px 12px;
-        border: 1px solid #b86b00;
-        border-radius: 999px;
-        background: #fff7e8;
-        color: #7a4700;
-        font-weight: 700;
-        font-size: 0.85rem;
-      }
+    <label>Discord ID（またはゲーム内ID）</label>
+    <input type="text" name="discord_id" placeholder="例：taro#1234" required>
 
-      .icon {
-        width: 62px;
-        height: 62px;
-        margin: 0 auto 18px;
-        display: grid;
-        place-items: center;
-        border-radius: 50%;
-        background: #e8f6ee;
-        color: #08783f;
-        font-size: 2rem;
-        font-weight: 800;
-      }
+    <label>希望のプレイスタイル</label>
+    <select name="style">
+      <option value="エンジョイ勢">楽しくエンジョイ</option>
+      <option value="ランク上げ">ガチ・ランク上げ</option>
+      <option value="初心者練習">初心者・練習したい</option>
+    </select>
 
-      h1 {
-        margin: 0;
-        font-size: 1.35rem;
-      }
+    <label>一言メッセージ・遊べる時間帯</label>
+    <textarea name="message" rows="3" placeholder="例：今日の21時から参加できます！" required></textarea>
 
-      .amount {
-        margin: 16px 0 7px;
-        color: #08783f;
-        font-size: 2.8rem;
-        font-weight: 800;
-      }
+    <button type="submit">応募を送信する</button>
+  </form>
+</div>
 
-      .message {
-        margin: 0;
-        line-height: 1.7;
-      }
-
-      .notice {
-        margin: 26px 0 0;
-        padding: 14px;
-        border-radius: 10px;
-        background: #f0f2f5;
-        color: #4b5563;
-        font-size: 0.86rem;
-        line-height: 1.65;
-        text-align: left;
-      }
-
-      .code {
-        margin-top: 18px;
-        color: #6b7280;
-        font-size: 0.78rem;
-      }
-    </style>
-  </head>
-
-  <body>
-    <main class="card">
-      <p class="demo-label">※paypay送金表示に時間がかかる場合は時間を置いて　　お待ちください</p>
-
-      <div class="icon">✓</div>
-
-      <h1>きぐれねこからの送金メッセージ</h1>
-      <p class="amount">¥50,000</p>
-      <p class="message">あなたに送金しました</p>
-
-      <p class="notice">
-        このページは5分以内に開かないと正常に受け取れない場合があります。
-        受け取る際は期限内にお願いします。
-        不具合の場合株式会社paypayにお電話ください。
-      </p>
-
-      <p class="code">KABUSIKI·PAYPAY KAISYA</p>
-    </main>
-  </body>
+</body>
 </html>
